@@ -5,4 +5,7 @@ that are earth.
 ## List of worlds #
 * [Earth](https://en.wikipedia.org/wiki/Earth)  
 
-[anchor](#intro)
+___
+   
+[  
+^top](#info)
