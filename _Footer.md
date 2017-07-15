@@ -1,1 +1,1 @@
-Tegami Productions llc. 2016-2017
+© 2016-2017 Tegami Productions, Inc.
