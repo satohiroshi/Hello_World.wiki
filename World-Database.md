@@ -1,1 +1,6 @@
-The world database is a comprehensive and exhaustive list of all worlds that are earth.
+##Info #  
+The world database is a comprehensive and exhaustive list of all worlds  
+that are earth.  
+
+##List of worlds #
+*Earth
