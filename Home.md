@@ -6,7 +6,7 @@ of git and GitHub.
   
   
 ## Credits #
-**Project: Hello_World!**  
+**Project: Hello_World**  
 **Author: Empoleon**  
 **Date: 07/15/2017**    
 **Tegami Productions 2016-2017**
